@@ -8,7 +8,7 @@ Personal academic website for Michael Sierra-Arévalo, Associate Professor of So
 
 | Layer | Tool |
 |---|---|
-| Static site generator | Hugo 0.157.0 (extended), pinned in `.github/workflows/deploy.yml` |
+| Static site generator | Hugo 0.164.0 (extended), pinned in `.github/workflows/deploy.yml` |
 | Theme | [Adritian](https://github.com/zetxek/adritian-free-hugo-theme) v1.9.8 via Hugo modules |
 | CSS | Bootstrap 5 (via npm) + custom palette in `assets/css/custom.css` |
 | Hosting | GitHub Pages, deployed via GitHub Actions on push to `main` |
@@ -43,7 +43,15 @@ lsof -ti :1313 | xargs kill -9
 
 Push to `main` → GitHub Actions builds and deploys automatically via `.github/workflows/deploy.yml`.
 
-Site data and `cv.pdf` are synced into this repo from a separate private repository that manages CV content. Do not edit `data/` files directly here — they will be overwritten on the next sync.
+### Which files to edit here
+
+A separate private repository (`cv`) syncs three files into this repo. Do not edit them here, because the next sync overwrites them:
+
+- `data/publications.yaml`
+- `data/writing.yaml`
+- `static/files/cv.pdf`
+
+All other content, including `data/media.yaml`, `data/book.yaml`, `data/project_cards.yaml`, and `data/projects/`, is owned by this repo. Edit it here.
 
 ---
 
@@ -72,7 +80,8 @@ data/
                           # title, journal/outlet, URL, abstract, tags, and optional project slug.
 
   media.yaml              # All media appearances: press, podcasts, TV/film.
-                          # Each entry has a sequential integer id, type, outlet, title, date, URL.
+                          # Each entry has a sequential integer id, category (press |
+                          # podcast_radio | tv_film), outlet, title, date, URL.
 
   writing.yaml            # Op-eds, essays, and journalism for the Writing page.
 
