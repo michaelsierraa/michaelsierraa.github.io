@@ -56,7 +56,7 @@
       {{- $status := default "published" .status -}}
       {{- if eq $status "forthcoming" -}}
         {{- $forthcoming = $forthcoming | append . -}}
-      {{- else if eq $status "working" -}}
+      {{- else if in (slice "working" "under-review" "revise-resubmit") $status -}}
         {{- $working = $working | append . -}}
       {{- else -}}
         {{- $published = $published | append . -}}
