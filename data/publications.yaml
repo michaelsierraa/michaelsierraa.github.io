@@ -300,11 +300,11 @@
   project: everyday-respect
   label: "Peer-Reviewed Journal Articles"
   authors: "Sierra-Arévalo, M., Alcocer, J., Brown, L., Delerme, R., Friedman, B., Graham, B. A. T., Muttram, H., Traeger, J., & Weller, N."
-  year: null
-  status: "forthcoming"
+  year: 2026
+  status: "published"
   journal: "Political Research Quarterly"
   title: "Police as Policymakers: How Experiences with Policy Implementation Shape Policy Representation"
-  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5766842"
+  url: "https://journals.sagepub.com/doi/10.1177/10659129261466246"
   tags: [policing, survey, topic-modeling, interviews, political-representation, race]
   abstract: |
     Studies of political representation tend to focus on public preferences and either legislative policy or the actions of elected officials. Alignment between public opinion and de jure policy is a key element of democratic politics. However, policy implementation determines de facto policy as experienced by the public. We combine survey and interview data about preferences and experiences with police traffic stops in Los Angeles, CA. Survey results show little variation across racial groups' reported preferences and experiences with traffic stops. However, we observe considerable variation in views of police performance. Interview data indicate that despite similar preferences regarding police treatment, minority respondents' direct and vicarious experiences with police create fear and anxiety that affect their views on present day policing. Studies of representation therefore should take account of policy implementation to understand what may be superficial correspondence between preferences and written policy.
