@@ -53,13 +53,13 @@ target = "assets/css/bootstrap-print.css"
 
 [params]
 title       = "Michael Sierra-Arévalo"
-description = "Associate Professor of Sociology at UT Austin. Author of The Danger Imperative. Writing about culture, risk, violence, law, with a focus on policing, firearms, violence prevention, and sports-betting."
+description = "Associate Professor of Sociology at UT Austin. Author of The Danger Imperative. Writing about culture, risk, violence, law, with a focus on policing, firearms, violence prevention, and sports betting."
 images      = ["/img/og-img.jpg"]
 themeColor  = "#595f39"
 
 [params.seo]
 siteName        = "Michael Sierra-Arévalo"
-siteDescription = "Associate Professor of Sociology at UT Austin. Author of The Danger Imperative. Writing about culture, risk, violence, law, with a focus on policing, firearms, violence prevention, and sports-betting."
+siteDescription = "Associate Professor of Sociology at UT Austin. Author of The Danger Imperative. Writing about culture, risk, violence, law, with a focus on policing, firearms, violence prevention, and sports betting."
 siteImage       = "/img/og-img.jpg"
 
 [params.seo.person]
