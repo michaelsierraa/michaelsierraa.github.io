@@ -323,11 +323,12 @@
 
 - category: article
   id: 19
-  status: revise-resubmit
+  status: conditional-accept
   project: everyday-respect
   authors: "Graham, B. A. T., Brown, L., Chochlakis, G., Dehghani, M., Delerme, R., Friedman, B., Graeden, E., Golazizian, P., Hebbar, R., Hejabi, P., Kommineni, A., Salinas, M., Sierra-Arévalo, M., Trager, J., Weller, N., & Narayanan, S."
   year: null
   title: "A Multi-Perspective Machine Learning Approach to Evaluating Police-Driver Interaction in Los Angeles"
+  journal: "Humanities and Social Sciences Communications"
   url: "https://arxiv.org/abs/2402.01703"
   tags: [policing, artificial-intelligence, machine-learning, body-worn-cameras, methods, traffic-stops]
   abstract: |
