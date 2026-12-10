@@ -4,6 +4,27 @@
 # ─── TELEVISION & FILM ───────────────────────────────────────────────────────
 
 - category: tv_film
+  id: 119
+  title: "Joven resulta herido en tiroteo tras persecución policial de Manor a Austin"
+  outlet: "Telemundo Austin"
+  date: "2026-12-09"
+  url: "https://telemundoaustin.com/news/local/joven-resulta-herido-en-tiroteo-tras-persecucion-policial-de-manor-a-austin"
+
+- category: tv_film
+  id: 117
+  title: "ICE won't say if officer was recording on a body camera during San Antonio shooting"
+  outlet: "ABC KSAT12"
+  date: "2026-12-09"
+  url: "https://www.ksat.com/news/ksat-investigates/2026/12/09/ice-wont-say-if-officer-was-recording-on-a-body-camera-during-san-antonio-shooting/"
+
+- category: tv_film
+  id: 118
+  title: "'I was very afraid for my life': Grandfather sues NISD police officer after school pickup turns violent"
+  outlet: "ABC KSAT12"
+  date: "2026-12-07"
+  url: "https://www.ksat.com/news/local/2026/12/07/i-was-very-afraid-for-my-life-grandfather-sues-nisd-police-officer-after-school-pickup-turns-violent/"
+
+- category: tv_film
   id: 113
   title: "Footage shows Northside ISD officer shoot woman outside packed football stadium"
   outlet: "ABC KSAT12"
@@ -31,6 +52,13 @@
   outlet: "C-SPAN"
   date: "2024-11-17"
   url: "https://www.c-span.org/program/public-affairs-event/2024-texas-book-festival-michael-sierra-arvalo-and-ieva-jusionyte/651892"
+
+- category: tv_film
+  id: 44
+  title: "Chesterfield Police hired company accused of 'pseudoscience' to analyze deadly shooting of Charles Byers"
+  outlet: "CBS6 News Richmond"
+  date: "2024-07-02"
+  url: "https://www.wtvr.com/news/local-news/chesterfield-police-force-science-charles-byers-july-2024"
 
 - category: tv_film
   id: 2
@@ -345,13 +373,6 @@
   outlet: "Reveal, Center for Investigative Journalism"
   date: "2024-07-13"
   url: "https://revealnews.org/podcast/how-police-guns-end-up-in-the-hands-of-criminals/"
-
-- category: press
-  id: 44
-  title: "Chesterfield Police hired company accused of 'pseudoscience' to analyze deadly shooting of Charles Byers"
-  outlet: "CBS6 News Richmond"
-  date: "2024-07-02"
-  url: "https://www.wtvr.com/news/local-news/chesterfield-police-force-science-charles-byers-july-2024"
 
 - category: press
   id: 45
