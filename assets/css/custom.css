@@ -607,3 +607,13 @@ footer a,
 footer a:visited {
   color: var(--color-surface);
 }
+
+/* Tighter top spacing on main content pages (theme default is 80px on desktop) */
+@media (min-width: 992px) {
+  .section.research-page,
+  .section.writing-page,
+  .section.book-page,
+  .section.media-page {
+    padding-top: 24px;
+  }
+}
