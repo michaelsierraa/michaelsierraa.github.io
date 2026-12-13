@@ -7,9 +7,10 @@
       {{ if $item.url }}<a href="{{ $item.url }}" target="_blank" rel="noopener noreferrer">{{ $item.title }}</a>{{ else }}{{ $item.title }}{{ end }}{{ if not (or (strings.HasSuffix $item.title "?") (strings.HasSuffix $item.title "!") (strings.HasSuffix $item.title ".")) }}.{{ end }}
     {{- else -}}
       {{ $item.authors }}
-      {{ if eq $item.status "forthcoming" }}(Forthcoming).{{ else }}({{ $item.year }}).{{ end }}
+      {{ if eq $item.status "forthcoming" }}(Forthcoming).{{ else if ne $item.status "conditional-accept" }}({{ $item.year }}).{{ end }}
       {{ if $item.url }}<a href="{{ $item.url }}" target="_blank" rel="noopener noreferrer">{{ $item.title }}</a>{{ else }}{{ $item.title }}{{ end }}.
       <em>{{ $item.journal }}</em>{{ with $item.volume }}, {{ . }}{{ end }}{{ with $item.issue }}({{ . }}){{ end }}{{ with $item.pages }}, {{ . }}{{ end }}.
+      {{ if eq $item.status "conditional-accept" }}[Conditionally Accepted]{{ end }}
     {{- end }}
   </p>
   {{ with $item.reprint }}<p class="text-muted small mb-0">{{ . }}</p>{{ end }}

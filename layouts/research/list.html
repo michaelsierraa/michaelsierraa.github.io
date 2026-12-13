@@ -11,19 +11,23 @@
 
     {{- $paperItems := where $pubs "category" "article" -}}
     {{- $paperItems = $paperItems | append (where $pubs "category" "conference_paper") -}}
-    {{/* Lifecycle order: forthcoming first, then published (year desc). Working papers are not listed here. */}}
+    {{/* Lifecycle order: forthcoming, conditionally accepted, then published (year desc). Working papers are not listed here. */}}
     {{- $forthcoming := slice -}}
+    {{- $conditional := slice -}}
     {{- $published   := slice -}}
     {{- range $paperItems -}}
       {{- $status := default "published" .status -}}
       {{- if eq $status "forthcoming" -}}
         {{- $forthcoming = $forthcoming | append . -}}
+      {{- else if eq $status "conditional-accept" -}}
+        {{- $conditional = $conditional | append . -}}
       {{- else if not (in (slice "working" "under-review" "revise-resubmit") $status) -}}
         {{- $published = $published | append . -}}
       {{- end -}}
     {{- end -}}
     {{- $paperItems = slice -}}
     {{- with $forthcoming }}{{ $paperItems = $paperItems | append (sort . "id" "desc") }}{{ end -}}
+    {{- with $conditional }}{{ $paperItems = $paperItems | append (sort . "id" "desc") }}{{ end -}}
     {{- with $published   }}{{ $paperItems = $paperItems | append (sort (sort . "id" "desc") "year" "desc") }}{{ end -}}
 
     <ul class="nav nav-tabs mb-4" id="researchTabs" role="tablist">
